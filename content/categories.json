@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ai-law",
+    "label": "AI+法律"
+  },
+  {
+    "id": "legal-practice",
+    "label": "法律实务"
+  },
+  {
+    "id": "industry",
+    "label": "行业观察"
+  },
+  {
+    "id": "methodology",
+    "label": "方法论/思维"
+  },
+  {
+    "id": "tech-hands-on",
+    "label": "技术实战"
+  },
+  {
+    "id": "data-analysis",
+    "label": "裁判数据分析"
+  }
+]
