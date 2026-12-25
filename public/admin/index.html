@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — 陈石 · 法与AI</title>
+  <style>
+    body { font-family: -apple-system, "PingFang SC", sans-serif; margin: 0; background: #F3EDE3; color: #1A1714; }
+    main { max-width: 720px; margin: 48px auto; padding: 0 20px; }
+    h1 { font-size: 26px; }
+    p { line-height: 1.7; }
+    code { background: #E7DFD0; padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>内容管理（git CMS）</h1>
+    <p>本站预留了 <code>/admin/</code> 入口，可接入 <a href="https://www.decapcms.org/">Decap CMS</a> 等基于 Git 的 CMS，实现在线写文章。</p>
+    <p>接入步骤：</p>
+    <ol>
+      <li>运行 <code>npx degit decap-cms/decap-cms-git-gateway public/admin</code> 覆盖本目录；</li>
+      <li>在 GitHub 创建 OAuth App，回调地址填 <code>https://&lt;你的Pages域名&gt;/admin/</code>；</li>
+      <li>在 Decap 后台配置 git gateway，绑定本仓库；</li>
+      <li>访问 <code>/admin/</code> 即可在线写作，提交后自动 push 到仓库并触发重新构建。</li>
+    </ol>
+  </main>
+</body>
+</html>
