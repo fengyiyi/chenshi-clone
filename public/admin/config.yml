@@ -1,0 +1,24 @@
+# Decap CMS 配置模板（接入 git-gateway 后使用）
+# 复制为 public/admin/config.yml 并按实际仓库修改 backend/media_folder
+
+backend:
+  name: git-gateway
+  branch: main # Cloudflare Pages 构建分支
+
+media_folder: public/articles
+public_folder: /articles
+
+collections:
+  - name: articles
+    label: 文章
+    folder: content/articles
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: 标题, name: title, widget: string }
+      - { label: 日期, name: date, widget: date, format: YYYY-MM-DD }
+      - { label: 分类, name: category, widget: select, options: [ai-law, legal-practice, industry, methodology, tech-hands-on, data-analysis] }
+      - { label: 摘要, name: excerpt, widget: text }
+      - { label: 阅读时长(分钟), name: readTime, widget: number }
+      - { label: 封面图, name: cover, widget: image, source: /articles }
+      - { label: 正文, name: body, widget: markdown }
