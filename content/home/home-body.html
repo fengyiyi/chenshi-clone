@@ -1,0 +1,905 @@
+<!-- ───── Decorative elements ───── -->
+  <div class="rail" aria-hidden="true"><i></i><i></i><i></i></div>
+  <span class="cross cross--tr" aria-hidden="true"></span>
+  <span class="cross cross--bl" aria-hidden="true"></span>
+  <span class="cross cross--br" aria-hidden="true"></span>
+
+  <!-- ───── Top Nav ───── -->
+  <header class="nav" role="banner">
+    <a href="#hero" class="nav__brand" aria-label="CSLawyer — 回到首页">
+      <span class="nav__brand-dot" aria-hidden="true"></span>
+      CSLawyer
+    </a>
+    <nav class="nav__links" id="primary-navigation" aria-label="主导航">
+      <a href="#about"><span lang="zh">关于</span><span lang="en">ABOUT</span></a>
+      <span class="sep">/</span>
+      <a href="#writing"><span lang="zh">文章</span><span lang="en">WRITING</span></a>
+      <span class="sep">/</span>
+      <a href="#speak"><span lang="zh">演讲</span><span lang="en">SPEAK</span></a>
+      <span class="sep">/</span>
+      <a href="#build"><span lang="zh">创造</span><span lang="en">BUILD</span></a>
+      <span class="sep">/</span>
+      <a href="#contact"><span lang="zh">联系</span><span lang="en">CONTACT</span></a>
+      <span class="sep">/</span>
+      <a href="/desktop" class="nav__desktop"><span lang="zh">桌面版</span><span lang="en">DESKTOP</span></a>
+      <span class="nav__stat"><i></i>178</span>
+      <a href="https://github.com/CSlawyer1985" class="nav__github" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.92.58.1.79-.25.79-.56v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18.92-.26 1.9-.38 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+      <span class="nav__lang-group">
+        <button class="nav__lang is-active" data-lang="zh" aria-label="中文">中</button>
+        <button class="nav__lang" data-lang="en" aria-label="English">EN</button>
+      </span>
+    </nav>
+    <button class="nav__toggle" id="nav-toggle" type="button"
+      aria-label="导航菜单" aria-controls="primary-navigation" aria-expanded="false">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ═══ HERO ═══ -->
+    <section class="hero hero-responsive" id="hero">
+      <div class="hero__left">
+        <h1 class="hero__wordmark" data-reveal><a href="about.html">CS</a></h1>
+        <div class="hero__lower">
+          <p class="hero__kicker" data-reveal>
+            <span class="dot"></span>
+            <span lang="zh">商事律师 × AI Builder</span>
+            <span lang="en">Commercial Lawyer × AI Builder</span>
+          </p>
+          <p class="hero__slogan" data-reveal>
+            <span lang="zh">深耕投融资、收购与商事争议解决<br>探索AI与法律的深度融合与商业应用</span>
+            <span lang="en">Investment, M&amp;A &amp; commercial disputes<br>Exploring the frontier of AI × legal practice</span>
+          </p>
+          <div class="hero__cta" data-reveal>
+            <a href="#writing" class="btn btn--ghost">
+              <span lang="zh">查看文章</span><span lang="en">Read Articles</span> <span class="arr">→</span>
+            </a>
+            <a href="#project-gallery" class="btn btn--link">
+              <span lang="zh">查看作品</span><span lang="en">View Projects</span> <span class="arr">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__right">
+        <figure class="portrait" data-portrait-responsive>
+          <div class="plane-home" aria-hidden="true"><img src="assets/paper-plane.webp" width="900" height="600" alt=""></div>
+          <span class="portrait__media">
+            <picture>
+              <source srcset="assets/portrait.webp" type="image/webp">
+              <img src="assets/portrait.png" alt="陈石手持话筒的肖像" class="portrait__img" width="1472" height="1068" fetchpriority="high">
+            </picture>
+          </span>
+          <span class="portrait__cross portrait__cross--tl"></span>
+          <span class="portrait__cross portrait__cross--br"></span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section class="about" id="about">
+      <div class="about__left">
+        <h2 class="about__title" data-reveal>
+          About me
+        </h2>
+        <div class="about__bio" data-reveal>
+          <p lang="zh">陈石，浙江海泰律师事务所副主任、高级合伙人。</p>
+          <p lang="zh">宁波市律协常务理事，检察机关民事行政案件咨询专家、第七届宁波仲裁委员会仲裁员、Cherry Studio 官方认证讲师。</p>
+          <p lang="zh">深耕投融资、收购与商事争议解决，累计服务项目投资额超千亿。</p>
+          <p lang="zh">著《赋能法律人：AI底层思维与应用范式》，创办「四明山法师 AI 夜校」公益课堂，培养业务与技术的双语者。<a href="about.html" lang="zh" style="color:#C0392B;font-weight:600;">[查看详情]</a></p>
+          <p lang="en">Chen Shi, Deputy Director &amp; Senior Partner at Zhejiang Haitai Law Firm.</p>
+          <p lang="en">Standing Council Member of Ningbo Lawyers Association; Prosecutorial Civil &amp; Administrative Case Advisory Expert; Arbitrator of the 7th Ningbo Arbitration Commission; Certified Cherry Studio Instructor.</p>
+          <p lang="en">15+ years in investment, M&amp;A, and commercial dispute resolution — over ¥100B served.</p>
+          <p lang="en">Author of "Empowering Lawyers: AI Fundamentals." Founded "Simingshan AI Night School" — cultivating bilinguals of business &amp; technology. <a href="about.html" lang="en" style="color:#C0392B;font-weight:600;">[Details]</a></p>
+        </div>
+
+        <!-- Blueprint profile -->
+        <figure class="blueprint" data-reveal>
+          <span class="bp__target bp__target--tl"></span>
+          <span class="bp__target bp__target--tr"></span>
+          <span class="bp__target bp__target--bl"></span>
+          <span class="bp__target bp__target--br"></span>
+          <span class="bp__plus" style="top:30%;left:25%">+</span>
+          <span class="bp__plus" style="top:70%;left:30%">+</span>
+          <span class="bp__plus" style="top:34%;left:62%">+</span>
+          <span class="bp__plus" style="top:60%;left:58%">+</span>
+          <span class="bp__ring" aria-hidden="true"></span>
+          <a href="about.html" aria-label="了解更多关于陈石">
+            <picture>
+              <source srcset="assets/portrait-about.webp" type="image/webp">
+              <img class="bp__img" src="assets/portrait-about.png" alt="陈石头像">
+            </picture>
+          </a>
+
+          <div class="bp__anno bp__anno--tl">
+            <p class="bp__lead"><i class="bp__sq"></i>
+              <span lang="zh">商事律师 / AI先行者</span>
+              <span lang="en">COMMERCIAL LAWYER / AI PIONEER</span>
+            </p>
+            <span class="bp__hr"></span>
+            <p class="bp__mono"><span lang="zh">写 · 讲 · 创</span><span lang="en">WRITE · SPEAK · BUILD</span></p>
+          </div>
+
+          <div class="bp__anno bp__anno--spec">
+            <p class="bp__mono bp__mono--key">SPEC.001</p>
+            <p class="bp__mono"><span lang="zh">领域&nbsp;&nbsp;: 建工/房地产 &amp; AI</span><span lang="en">FOCUS&nbsp;&nbsp;: CONSTRUCTION &amp; AI</span></p>
+            <p class="bp__mono"><span lang="zh">职位&nbsp;&nbsp;: 副主任、高级合伙人</span><span lang="en">ROLE&nbsp;&nbsp;: DEPUTY DIRECTOR, SR. PARTNER</span></p>
+            <p class="bp__mono"><span lang="zh">年限&nbsp;&nbsp;: 15年+</span><span lang="en">YEARS&nbsp;: 15+</span></p>
+            <p class="bp__mono"><span lang="zh">地点&nbsp;&nbsp;: 浙江宁波</span><span lang="en">LOCATION: NINGBO, ZHEJIANG</span></p>
+            <p class="bp__mono"><span lang="zh">价值&nbsp;&nbsp;: 长期主义</span><span lang="en">VALUE&nbsp;&nbsp;: LONG-TERM</span></p>
+          </div>
+
+          <div class="bp__anno bp__anno--ver">
+            <p class="bp__mono bp__mono--key">VER. 2.0.0</p>
+            <p class="bp__mono"><span lang="zh">日期: 2026</span><span lang="en">DATE. 2026</span></p>
+            <p class="bp__mono bp__mono--mt"><span lang="zh">荣誉: 8 项</span><span lang="en">HONORS: 8</span></p>
+            <p class="bp__mono"><span lang="zh">文章: 178 篇</span><span lang="en">ARTICLES: 178</span></p>
+          </div>
+
+          <div class="bp__anno bp__anno--tr">
+            <p class="bp__mono bp__mono--key">ID // CHEN SHI</p>
+          </div>
+
+          <div class="bp__anno bp__anno--cat">
+            <p class="bp__mono"><span lang="zh">分类</span><span lang="en">CATEGORY</span></p>
+            <p class="bp__mono"><span lang="zh">公开建造中</span><span lang="en">IN PUBLIC</span></p>
+            <span class="bp__hatch" aria-hidden="true"></span>
+          </div>
+
+          <div class="bp__anno bp__anno--focus">
+            <p class="bp__mono bp__mono--key">FOCUS</p>
+            <p class="bp__mono">· <span lang="zh">争议解决</span><span lang="en">DISPUTE RESOLUTION</span></p>
+            <p class="bp__mono">· <span lang="zh">投融资</span><span lang="en">INVESTMENT</span></p>
+            <p class="bp__mono">· <span lang="zh">收购兼并</span><span lang="en">M&amp;A</span></p>
+            <p class="bp__mono">· AI+<span lang="zh">法律</span><span lang="en">LEGAL</span></p>
+          </div>
+
+          <div class="bp__anno bp__anno--est">
+            <p class="bp__mono"><span lang="zh">始于 2011</span><span lang="en">EST. 2011</span></p>
+          </div>
+
+          <figcaption class="bp__coords">N 29° 52′&nbsp;&nbsp;&nbsp;&nbsp;E 121° 33′&nbsp;&nbsp;&nbsp;&nbsp;NINGBO · ZHEJIANG</figcaption>
+        </figure>
+      </div>
+
+      <!-- Right: flow + signal station -->
+      <div class="about__right">
+        <div class="flow" data-reveal>
+          <div class="flow__node">
+            <span class="flow__zh" lang="zh">写</span><span class="flow__zh" lang="en">W</span>
+            <span class="flow__en">WRITE</span>
+          </div>
+          <span class="flow__link"></span>
+          <div class="flow__node">
+            <span class="flow__zh" lang="zh">讲</span><span class="flow__zh" lang="en">S</span>
+            <span class="flow__en">SPEAK</span>
+          </div>
+          <span class="flow__link"></span>
+          <div class="flow__node">
+            <span class="flow__zh" lang="zh">创</span><span class="flow__zh" lang="en">B</span>
+            <span class="flow__en">BUILD</span>
+          </div>
+        </div>
+
+<div class="signal station" id="media-station">
+  <div class="signal__head"><h3 class="signal__title"><span lang="zh">全媒体工作站</span><span lang="en">Media Station</span></h3><span class="station-label">ON AIR / 06</span></div>
+  <ul class="station-list"><li><a class="channel" href="https://space.bilibili.com/354063681" target="_blank" rel="noopener noreferrer"><span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="m7 2 4 5m6-5-4 5M8 12v4m8-4v4"/></svg></span><span class="channel-text"><strong><span lang="zh">哔哩哔哩</span><span lang="en">Bilibili</span></strong><span>法律AGI之路</span></span><span class="channel-kind">视频 / VIDEO</span><span class="channel-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></li>
+<li><a class="channel" href="https://github.com/CSlawyer1985" target="_blank" rel="noopener noreferrer"><span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m13 5v-4a3 3 0 0 0-.8-2.2c2.7-.3 5.6-1.3 5.6-6A4.8 4.8 0 0 0 19.5 6a4.5 4.5 0 0 0-.1-3s-1-.3-3.4 1.3a12 12 0 0 0-6 0C7.6 2.7 6.6 3 6.6 3a4.5 4.5 0 0 0-.1 3A4.8 4.8 0 0 0 5.2 9.8c0 4.7 2.9 5.7 5.6 6A3 3 0 0 0 10 18v4"/></svg></span><span class="channel-text"><strong><span lang="zh">GitHub</span><span lang="en">GitHub</span></strong><span>CSlawyer1985</span></span><span class="channel-kind">开源 / CODE</span><span class="channel-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></li>
+<li><a class="channel" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzA4ODUyMjczMw==&amp;action=getalbum&amp;album_id=4515751721251586051#wechat_redirect" target="_blank" rel="noopener noreferrer" aria-label="查看法律AGI之路的 AI Builder 文章合集"><span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0-4-4-7-9-7S2 6 2 10c0 2 1 4 3 5l-1 4 4-2h3"/><path d="M22 16c0-3-2-5-5-5s-5 2-5 5 2 5 5 5h2l3 1-1-3z"/><path d="M7 8h1m6 0h1"/></svg></span><span class="channel-text"><strong><span lang="zh">公众号</span><span lang="en">WeChat</span></strong><span>法律AGI之路 · AI Builder 合集</span></span><span class="channel-kind">文章 / ESSAYS</span><span class="channel-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></li>
+<li><a class="channel" href="https://www.xiaohongshu.com/user/profile/60f2c47d0000000001006147" target="_blank" rel="noopener noreferrer" aria-label="查看法律AGI之路的小红书主页"><span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v18m4-12h4m-4 4h4"/></svg></span><span class="channel-text"><strong><span lang="zh">小红书</span><span lang="en">Xiaohongshu</span></strong><span>法律AGI之路</span></span><span class="channel-kind">日常 / NOTES</span><span class="channel-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></li>
+<li><a class="channel" href="https://www.zhihu.com/people/chen-shi-43" target="_blank" rel="noopener noreferrer"><span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h9M6 3l-3 7m5-4v6c0 5-2 7-5 9m0-8h10m-5 2 4 5M16 5h6v13h-3l-3 3z"/></svg></span><span class="channel-text"><strong><span lang="zh">知乎</span><span lang="en">Zhihu</span></strong><span>陈石</span></span><span class="channel-kind">观点 / IDEAS</span><span class="channel-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></li>
+<li><a class="channel" href="mailto:worldmodel@agent.qq.com" ><span class="channel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span><span class="channel-text"><strong><span lang="zh">邮箱</span><span lang="en">Email</span></strong><span>worldmodel@agent.qq.com</span></span><span class="channel-kind">联系 / CONTACT</span><span class="channel-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a></li></ul>
+  <div class="station-foot"><span>CHEN SHI · ACROSS THE WEB</span><a href="#project-gallery"><span lang="zh">探索我的作品</span><span lang="en">Explore my projects</span> ↗</a></div>
+</div>
+      </div>
+    </section>
+
+    <!-- ═══ WRITING ═══ -->
+    <section class="writing" id="writing">
+      <h2 class="writing__title" data-reveal>
+        Writing
+      </h2>
+
+      <div class="writing__grid">
+        <!-- Feature article — JS dynamically populates from data/articles.json -->
+        <a class="feat" href="#" data-reveal id="feat-article">
+          <span class="feat__frame">
+            <img class="feat__img" alt="" loading="lazy" onerror="this.parentElement.style.background='linear-gradient(135deg,#2c3e50,#8b2500)';this.style.display='none';">
+          </span>
+          <div class="feat__body">
+            <h3 class="feat__title" id="feat-title"></h3>
+            <p class="feat__dek" id="feat-dek"></p>
+            <div class="feat__meta">
+              <span class="feat__tag" id="feat-tag"></span>
+              <span class="dotsep"></span>
+              <span id="feat-date"></span>
+              <span class="feat__views">
+                <svg class="viewico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+                <span id="feat-readtime">5 分钟阅读</span>
+              </span>
+            </div>
+            <span class="feat__read"><span lang="zh">阅读</span><span lang="en">Read</span> <span class="arr">→</span></span>
+          </div>
+        </a>
+
+        <!-- Article list (02, 03, 04, 05) — JS populated -->
+        <div class="writing__list" id="writing-list"></div>
+      </div>
+
+      <a class="writing__all" href="articles/" data-reveal>
+        <span lang="zh">全部文章</span><span lang="en">All Articles</span> <span class="arr">→</span>
+      </a>
+    </section>
+
+    <!-- ═══ SPEAK ═══ -->
+    <section class="speak" id="speak">
+      <div class="speak__deck" data-reveal>
+        <div class="speak__stage">
+          <video
+            id="speak-player"
+            class="speak__video"
+            src="/assets/videos/chenshi-intro-20261111.mp4"
+            poster="assets/speak/main.webp"
+            controls
+            playsinline
+            preload="none"
+            title="正在播放的视频"
+          ></video>
+        </div>
+        <nav class="speak__side" aria-label="切换播放的视频">
+          <button class="speak__pick is-active" type="button" data-src="/assets/videos/chenshi-intro-20261111.mp4" data-poster="assets/speak/main.webp" aria-current="true">
+            <span class="speak__pick-thumb"><img src="assets/speak/main.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="en">chenshi</span>
+              <span class="speak__pick-dur">1 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1a6sS6xExF">
+            <span class="speak__pick-thumb"><img src="assets/speak/intuition-fallacy.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">法律人关于 AI 的直觉谬误</span>
+              <span class="speak__pick-dur">89 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1axs86PEAq" data-start-time="24.5">
+            <span class="speak__pick-thumb"><img src="assets/speak/star-lab.webp" alt="" width="640" height="360" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">星辰实验场：一位律师的 AI 极客之路</span>
+              <span class="speak__pick-dur">103 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1dVWg62EcL">
+            <span class="speak__pick-thumb"><img src="assets/speak/agent-course.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">看懂 Agent：原理、产品与认知框架</span>
+              <span class="speak__pick-dur">74 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1wuMQ6qEgc">
+            <span class="speak__pick-thumb"><img src="assets/speak/ai-practice.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">法律人的 AI 应用实践（详细版）</span>
+              <span class="speak__pick-dur">176 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1yUXmBzEGd">
+            <span class="speak__pick-thumb"><img src="assets/speak/ai-path-2026.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">法律人 AI 赋能之路（2026 版）</span>
+              <span class="speak__pick-dur">157 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1Wi4y1p7Xu">
+            <span class="speak__pick-thumb"><img src="assets/speak/company-law.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">新公司法之公司资本制度（财篇）</span>
+              <span class="speak__pick-dur">88 分钟</span>
+            </span>
+          </button>
+          <button class="speak__pick" type="button" data-bvid="BV1SzEgz3EM1">
+            <span class="speak__pick-thumb"><img src="assets/speak/litigation-flow.webp" alt="" width="480" height="270" loading="lazy"></span>
+            <span class="speak__pick-meta">
+              <span class="speak__pick-title" lang="zh">民商事案件前期准备工作流程：工具整合与实战案例解析</span>
+              <span class="speak__pick-dur">108 分钟</span>
+            </span>
+          </button>
+        </nav>
+      </div>
+      <div class="speak__foot">
+        <div class="speak__wordwrap">
+          <span class="section-kicker" data-reveal>
+            <span lang="zh">讲 — SPEAK</span><span lang="en">SPEAK</span>
+          </span>
+          <h2 class="speak__title" data-reveal>
+            Speak
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ BUILD ═══ -->
+    <section class="build" id="build">
+      <div class="build__git" aria-hidden="true">
+        <span class="git__branch">⊖&nbsp;&nbsp; main ——</span>
+        <span class="git__line"></span>
+        <span class="git__row"><i></i><b>a1b2c3d</b><em>feat: legal-agent-harness</em></span>
+        <span class="git__row"><i></i><b>d4e5f6a</b><em>feat: docx-review-pipeline</em></span>
+        <span class="git__row"><i></i><b>f7a8b9c</b><em>feat: knowledge-base-system</em></span>
+        <span class="git__row git__row--head"><i></i><b>HEAD ——</b><em>build: in public</em></span>
+        <span class="git__row git__row--ghost"><i></i></span>
+        <span class="git__row git__row--ghost"><i></i></span>
+      </div>
+
+      <div class="build__left" data-reveal>
+        <span class="build__kicker">
+          <span lang="zh">创 — BUILD</span><span lang="en">BUILD</span>
+        </span>
+        <h2 class="build__title">Build</h2>
+        <p class="build__sub">
+          <span class="dot"></span>
+          <span lang="zh">公开建造中 · AI+法律工具开源</span>
+          <span lang="en">Building in public · AI+Legal open source</span>
+        </p>
+        <a class="build__cta" href="https://github.com/CSlawyer1985" target="_blank" rel="noopener">
+          <span class="build__cta-text" lang="zh">关注我的 GitHub</span>
+          <span class="build__cta-text" lang="en">Follow my GitHub</span>
+          <svg class="github-mark" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.92.58.1.79-.25.79-.56v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18.92-.26 1.9-.38 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span class="arr">→</span>
+        </a>
+      </div>
+
+      <div class="build__terminal" data-build data-reveal>
+        <div class="term__bar"><i></i><i></i><i></i></div>
+        <div class="term__body">
+          <pre class="term__code" data-typed aria-hidden="true">$ claude "审查这份建设工程施工合同"
+[Tool Call] read_file("施工合同.docx")
+[Tool Call] search_knowledge_base("建工合同 效力 风险")
+[Tool Call] search_regulations("建工解释二 第1条")
+[Output] 发现 3 处高风险条款，7 处中风险条款
+[System] 生成法律意见书中...</pre>
+          <div class="term__compile">
+            <span class="term__ver">v2.0.0 · <span data-compile-label>booting...</span></span>
+            <div class="term__bar2"><i data-progress-bar style="width:0%"></i></div>
+            <span class="term__pct" data-progress-num>0%</span>
+          </div>
+        </div>
+      </div>
+
+      <span class="build__plus" aria-hidden="true">+</span>
+
+      <div class="build__queue" aria-hidden="true">
+        <span class="queue__label">queued</span>
+        <span class="queue__brace">{</span>
+        <ul>
+          <li>legal-agent-harness</li>
+          <li>docx-review-skill</li>
+          <li>knowledge-base-mcp</li>
+          <li>legalwiki.cn</li>
+        </ul>
+      </div>
+      <div class="build__ruler" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+        <span>0</span><span>240</span><span>480</span><span>720</span><span>960</span>
+      </div>
+    </section>
+
+<section class="project-gallery" id="project-gallery" aria-labelledby="gallery-heading">
+  <header class="gallery-head"><div><p class="gallery-kicker">THE BUILD INDEX <span>/ 01—16</span></p><h2 id="gallery-heading"><span lang="zh">想法，做成了这些。</span><span lang="en">Ideas, made tangible.</span></h2></div><div class="gallery-aside"><p><span lang="zh">课程、工具与实验，持续建造中。</span><span lang="en">Courses, tools and experiments. Always building.</span></p></div></header>
+  <div class="project-grid"><article class="project-item project-night-school">
+  <a class="project-link" href="https://legalagi.cn/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="night-school">
+      <img src="assets/portfolio/night-school.webp" alt="" width="1536" height="1024" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">01 / EDUCATION</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g transform="matrix(1 .085 0 1 282 141)">
+  <path class="scene-fill school-wash" d="M0 0h141v57H0z" fill="#f4d7a2"/>
+  <g stroke="#f6ead4" stroke-width="1.8" stroke-linecap="round">
+    <path class="loop draw school-a" pathLength="1" d="M16 18h32m15 0h28m14 0h20"/>
+    <path class="loop draw school-b" pathLength="1" d="M32 20v18h23m29-18v18H67m45-18v18H93"/>
+    <path class="loop draw school-c" pathLength="1" d="M60 40v8h51"/>
+  </g>
+  <g fill="#f6ead4"><circle class="loop appear school-a" cx="14" cy="18" r="3"/><circle class="loop appear school-b" cx="60" cy="38" r="4"/><circle class="loop appear school-c" cx="116" cy="48" r="3"/></g>
+</g>
+<g class="loop scene-caption school-c"><rect x="28" y="330" width="144" height="37" rx="2" fill="#f5edde"/><path d="m42 350 5 5 10-12" stroke="#b63c2f" stroke-width="2"/><text x="67" y="354">学习 · 实践 · 创造</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">01</span><div><h3><span lang="zh">四明山法师 AI 夜校</span><span lang="en">AI Night School</span></h3><p><span lang="zh">培养业务与技术的双语者。</span><span lang="en">Learning AI through hands-on practice.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-claude-legal">
+  <a class="project-link" href="https://claude.legalagi.cn/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="claude-legal">
+      <img src="assets/portfolio/claude-legal.webp" alt="" width="1536" height="1024" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">02 / LEGAL AI</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g transform="matrix(1 -.16 .18 1 174 71)">
+  <path class="loop review-band" d="M0 0h112v16H0z" fill="#b63c2f" opacity=".13"/>
+  <g stroke="#b63c2f" stroke-width="2.4" stroke-linecap="round">
+    <path class="loop draw review-a" pathLength="1" d="M-5 51l4 4 8-11M6 54h70"/>
+    <path class="loop draw review-b" pathLength="1" d="M-5 100l4 4 8-11M6 103h90"/>
+    <path class="loop draw review-c" pathLength="1" d="M-5 150l4 4 8-11M6 153h60"/>
+  </g>
+</g>
+<g class="loop pop review-result"><rect x="358" y="92" width="135" height="52" rx="2" fill="#f5edde" stroke="#c2ae93"/><circle cx="378" cy="118" r="10" stroke="#b63c2f"/><path d="m373 118 4 4 7-8" stroke="#b63c2f" stroke-width="2"/><text x="397" y="123">逐项审阅</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">02</span><div><h3><span lang="zh">Claude for Legal ZH</span><span lang="en">Claude for Legal ZH</span></h3><p><span lang="zh">面向中国法律实务的 AI 法律技能插件集。</span><span lang="en">AI legal skills for Chinese legal practice.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-legal-wiki">
+  <a class="project-link" href="https://wiki.legalagi.cn/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="legal-wiki">
+      <img src="assets/portfolio/legal-wiki.webp" alt="" width="1536" height="1024" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">03 / KNOWLEDGE</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g stroke="#b63c2f" stroke-width="2" stroke-linecap="round">
+  <path class="loop draw wiki-a" pathLength="1" d="M310 50 225 51 174 96 214 105 274 100 310 50"/>
+  <path class="loop draw wiki-b" pathLength="1" d="M310 50 361 64 394 70 447 108 440 161M310 50 394 70"/>
+  <path class="loop draw wiki-c" pathLength="1" d="M214 105 263 75 310 50 350 96 394 70"/>
+</g>
+<g fill="#b63c2f"><circle class="loop node-pulse wiki-a" cx="225" cy="51" r="5"/><circle class="loop node-pulse wiki-b" cx="394" cy="70" r="5"/><circle class="loop node-pulse wiki-c" cx="310" cy="50" r="6"/></g>
+<circle class="loop wiki-traveler" r="3.5" fill="#f8ead3" stroke="#b63c2f" stroke-width="2"/>
+<g class="loop scene-caption wiki-c"><rect x="28" y="330" width="160" height="37" rx="2" fill="#f5edde"/><circle cx="46" cy="349" r="4" fill="#b63c2f"/><text x="59" y="354">概念之间，有迹可循</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">03</span><div><h3><span lang="zh">法律概念 Wiki</span><span lang="en">Legal Concept Wiki</span></h3><p><span lang="zh">让法律概念彼此连接，让知识有迹可循。</span><span lang="en">Explore legal concepts and their connections.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-skill-hub">
+  <a class="project-link" href="https://skill.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="skill-hub">
+      <img src="assets/portfolio/skill-hub.webp" alt="" width="1536" height="1024" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">04 / OPEN SOURCE</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g stroke="#b63c2f" stroke-width="2">
+  <path class="loop draw skill-wire" pathLength="1" d="M285 142 175 142 175 85M285 142 410 142 410 92M285 142v122"/>
+  <g class="loop socket-ring"><path d="m241 168 55 9 21-29m-71 31 49 9 26-34" fill="none"/></g>
+  <g class="loop skill-module"><path d="m264 97 60 5-8 30-59-6z" fill="#b63c2f" fill-opacity=".12"/><path d="m257 126 59 6v33l-59-7z" fill="#b63c2f" fill-opacity=".12"/></g>
+</g>
+<g class="loop pop skill-one"><rect x="65" y="56" width="115" height="34" rx="2" fill="#f5edde"/><text x="80" y="79">检索 Skill</text></g>
+<g class="loop pop skill-two"><rect x="417" y="100" width="119" height="34" rx="2" fill="#f5edde"/><text x="432" y="123">审阅 Skill</text></g>
+<g class="loop pop skill-three"><rect x="335" y="303" width="151" height="37" rx="2" fill="#f5edde"/><path d="m349 323 5 5 10-12" stroke="#b63c2f" stroke-width="2"/><text x="376" y="327">组合 · 复用</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">04</span><div><h3><span lang="zh">法律人 Skill 仓库</span><span lang="en">Legal Skill Hub</span></h3><p><span lang="zh">发现与复用法律工作中的 AI 技能。</span><span lang="en">Discover reusable AI skills for legal work.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-memoball">
+  <a class="project-link" href="https://memoball.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="memoball">
+      <img src="assets/portfolio/memoball.webp" alt="" width="1536" height="1024" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">05 / PRODUCTIVITY</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g class="loop memo-input"><rect x="38" y="152" width="166" height="68" rx="9" fill="#f5edde" stroke="#c2ae93"/>
+  <g stroke="#b63c2f" stroke-width="3.5" stroke-linecap="round">
+    <path class="loop voice-bar" style="--bar:0" d="M61 173v20"/><path class="loop voice-bar" style="--bar:1" d="M69 173v20"/><path class="loop voice-bar" style="--bar:2" d="M77 173v20"/><path class="loop voice-bar" style="--bar:3" d="M85 173v20"/><path class="loop voice-bar" style="--bar:4" d="M93 173v20"/><path class="loop voice-bar" style="--bar:5" d="M101 173v20"/><path class="loop voice-bar" style="--bar:6" d="M109 173v20"/>
+  </g><text x="126" y="190">记下来</text>
+</g>
+<path class="loop draw memo-route" pathLength="1" d="M205 186c49 0 55 81 132 81" stroke="#b63c2f" stroke-width="2" stroke-dasharray="5 5"/>
+<g class="loop memo-calendar">
+  <rect x="340" y="128" width="173" height="183" rx="5" fill="#f5edde" stroke="#c2ae93"/>
+  <path d="M340 163h173" stroke="#c2ae93"/><path d="M367 118v20m120-20v20" stroke="#675e51" stroke-width="4" stroke-linecap="round"/>
+  <text x="361" y="152" class="scene-mono">CALENDAR</text>
+  <rect x="359" y="181" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="395" y="181" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="431" y="181" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="467" y="181" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="359" y="213" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="395" y="213" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="431" y="213" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="467" y="213" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="359" y="245" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="395" y="245" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="431" y="245" width="23" height="20" rx="2" fill="#e4d8c4"/><rect x="467" y="245" width="23" height="20" rx="2" fill="#e4d8c4"/>
+  <rect class="loop memo-event" x="395" y="213" width="59" height="20" rx="2" fill="#b63c2f"/>
+  <g class="loop memo-check"><circle cx="491" cy="300" r="23" fill="#b63c2f"/><path d="m480 300 7 7 14-16" stroke="#fff4de" stroke-width="3"/></g>
+</g>
+<g class="loop scene-caption memo-check"><rect x="35" y="330" width="190" height="37" rx="2" fill="#f5edde"/><text x="50" y="354">由你确认，再写入日历</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">05</span><div><h3><span lang="zh">MemoBall</span><span lang="en">MemoBall</span></h3><p><span lang="zh">随口记下安排，确认后写入系统日历。</span><span lang="en">Capture an idea. Confirm it. Add it to your calendar.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-agent-structure">
+  <a class="project-link" href="https://learn-agent.legalagi.cn/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="agent-structure">
+      <img src="assets/portfolio/agent-structure.webp" alt="" width="1536" height="1024" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">06 / INTERACTIVE</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g stroke="#b63c2f" stroke-width="2.3" stroke-linecap="round">
+  <path class="loop draw agent-input" pathLength="1" d="M147 268 181 275 181 240 285 240 285 172"/>
+  <path class="loop draw agent-think" pathLength="1" d="M287 172 299 173 299 66 328 66M287 143l-55-9"/>
+  <path class="loop draw agent-output" pathLength="1" d="M322 146 359 159 359 244 408 259 442 285 442 326"/>
+</g>
+<g class="loop pop agent-input"><rect x="62" y="193" width="94" height="35" rx="2" fill="#f5edde"/><text x="78" y="217">01 输入</text></g>
+<g class="loop pop agent-think"><rect x="363" y="82" width="96" height="35" rx="2" fill="#f5edde"/><text x="379" y="106">02 编排</text></g>
+<g class="loop pop agent-output"><rect x="451" y="261" width="99" height="35" rx="2" fill="#f5edde"/><text x="467" y="285">03 执行</text></g>
+<circle class="loop agent-packet" r="4" fill="#b63c2f"/>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">06</span><div><h3><span lang="zh">法律 Agent 解构</span><span lang="en">Anatomy of a Legal Agent</span></h3><p><span lang="zh">拆开一个 Agent，看清它如何协作。</span><span lang="en">Look inside an agent and see how it works.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-dsh-desktop">
+  <a class="project-link" href="https://dsh.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="dsh-desktop">
+      <img src="assets/portfolio/dsh-desktop.webp" alt="" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">07 / DESKTOP</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g transform="matrix(1 .07 0 1 218 89)">
+  <rect x="0" y="0" width="119" height="104" rx="3" fill="#302f2a" stroke="#a89e8b" stroke-width=".8"/>
+  <g fill="#f5edde" class="scene-mono"><text x="9" y="19" font-size="13">DSH &gt;_</text>
+    <text class="loop dsh-line dsh-a" x="9" y="42" font-size="8">runtime · ready</text>
+    <text class="loop dsh-line dsh-b" x="9" y="58" font-size="8">config · loaded</text>
+    <text class="loop dsh-line dsh-c" x="9" y="74" font-size="8">local · connected</text>
+  </g>
+  <path d="M9 90h100" stroke="#5b574d" stroke-width="3"/>
+  <path class="loop draw dsh-progress" pathLength="1" d="M9 90h100" stroke="#c77952" stroke-width="3"/>
+</g>
+<g fill="#b63c2f"><circle class="loop dsh-led dsh-a" cx="467" cy="181" r="4"/><circle class="loop dsh-led dsh-b" cx="467" cy="220" r="3"/><circle class="loop dsh-led dsh-c" cx="467" cy="265" r="3"/></g>
+<g class="loop pop dsh-ready"><rect x="44" y="327" width="193" height="39" rx="2" fill="#f5edde"/><circle cx="63" cy="347" r="4" fill="#b63c2f"/><text x="79" y="352">双击启动 · 本地运行</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">07</span><div><h3><span lang="zh">DeepSeek Harness<br>桌面客户端</span><span lang="en">DeepSeek Harness<br>Desktop</span></h3><p><span lang="zh">双击即用，让本地 Harness 开箱运行。</span><span lang="en">Your local Harness, ready in a double-click.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-rulenav">
+  <a class="project-link" href="https://rule.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="rulenav">
+      <img src="assets/portfolio/rulenav.webp" alt="纪考工作台 RuleNav 的规则定位工作台微缩模型" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">08 / LEGAL WORKBENCH</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<path class="loop draw rulenav-route" pathLength="1" d="M112 248C158 248 181 214 241 188M364 188C401 188 421 207 447 207" stroke="#b63c2f" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect class="loop rulenav-scan" x="248" y="76" width="112" height="14" rx="2" fill="#b63c2f" opacity=".14"/>
+<g stroke="#b63c2f" stroke-width="2.2" stroke-linecap="round">
+  <path class="loop draw rulenav-clause-a" pathLength="1" d="M255 120h74M255 134h58"/>
+  <path class="loop draw rulenav-clause-b" pathLength="1" d="M255 163h81M255 177h64"/>
+  <path class="loop draw rulenav-clause-c" pathLength="1" d="M255 206h60"/>
+</g>
+<g fill="#b63c2f"><circle class="loop node-pulse rulenav-node-a" cx="112" cy="248" r="5"/><circle class="loop node-pulse rulenav-node-b" cx="304" cy="188" r="6"/><circle class="loop node-pulse rulenav-node-c" cx="447" cy="207" r="5"/></g>
+<circle class="loop rulenav-packet" r="4" fill="#b63c2f"/>
+<g class="loop pop rulenav-input-label"><rect x="48" y="292" width="100" height="35" rx="2" fill="#f5edde"/><text x="64" y="315">01 事实</text></g>
+<g class="loop pop rulenav-rule-label"><rect x="232" y="260" width="104" height="35" rx="2" fill="#f5edde"/><text x="248" y="283">02 规则</text></g>
+<g class="loop pop rulenav-result"><rect x="386" y="290" width="169" height="39" rx="2" fill="#f5edde"/><circle cx="405" cy="310" r="4" fill="#b63c2f"/><text x="419" y="315">依据已定位</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">08</span><div><h3><span lang="zh">纪考工作台 · RuleNav</span><span lang="en">RuleNav Workbench</span></h3><p><span lang="zh">从投诉事实定位违规行为与责任依据。</span><span lang="en">Trace complaint facts to rules and responsibility grounds.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-legal-meta-skill">
+  <a class="project-link" href="https://skill.chenshi.ai/legal-meta-skill" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="legal-meta-skill">
+      <img src="assets/portfolio/legal-meta-skill.webp" alt="法律元 SKILL 六阶段法律能力装配台微缩模型" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">09 / META SKILL</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<path class="loop draw meta-route" pathLength="1" d="M104 245h102l42-35h65l62 48h74l72-18" stroke="#b63c2f" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect class="loop meta-scan" x="78" y="112" width="105" height="13" rx="2" fill="#b63c2f" opacity=".14"/>
+<path class="loop draw meta-contract" pathLength="1" d="M236 176h72m-72 14h48m-48 14h64" stroke="#b63c2f" stroke-width="2" stroke-linecap="round"/>
+<path class="loop draw meta-eval" pathLength="1" d="M407 167h80m-80 16h80" stroke="#b63c2f" stroke-width="2" stroke-linecap="round"/>
+<circle class="loop meta-packet" r="4" fill="#b63c2f"/>
+<g class="loop pop meta-input-label"><rect x="35" y="296" width="112" height="35" rx="2" fill="#f5edde"/><text x="51" y="319">01 输入</text></g>
+<g class="loop pop meta-package-label"><rect x="219" y="296" width="126" height="35" rx="2" fill="#f5edde"/><text x="235" y="319">04 封装</text></g>
+<g class="loop pop meta-review-label"><rect x="390" y="296" width="163" height="35" rx="2" fill="#f5edde"/><circle cx="410" cy="314" r="4" fill="#b63c2f"/><text x="424" y="319">06 复核通过</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">09</span><div><h3><span lang="zh">法律元 SKILL</span><span lang="en">Legal Meta Skill</span></h3><p><span lang="zh">把重复的法律工作流，治理成可复用、可评测的 Agent Skill。</span><span lang="en">Turn repeatable legal workflows into governed, testable Agent Skills.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-inkpeg">
+  <a class="project-link" href="https://inkpeg.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="inkpeg">
+      <img src="assets/portfolio/inkpeg.webp" alt="" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">10 / UTILITY</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g stroke="#b63c2f" stroke-width="2" stroke-linecap="round">
+  <path class="loop draw peg-wire" pathLength="1" d="M125 113 Q 297 179 468 113"/>
+  <path class="loop draw peg-drop-line" pathLength="1" d="M427 127v24"/>
+</g>
+<g class="loop pop peg-drop"><rect x="392" y="151" width="70" height="48" fill="#f8f2e4" stroke="#cec2aa"/><rect x="398" y="159" width="44" height="7" fill="#b63c2f"/><rect x="398" y="172" width="56" height="4" fill="#ddd4c2"/><rect x="398" y="181" width="40" height="4" fill="#ddd4c2"/></g>
+<g class="loop pop peg-copy"><rect x="476" y="170" width="112" height="35" fill="#f5edde"/><path d="m490 187 6 6 11-13" stroke="#b63c2f" stroke-width="2"/><text x="516" y="193">单击复制</text></g>
+<g class="loop pop peg-note"><rect x="339" y="161" width="80" height="7" fill="#b63c2f"/></g>
+<g class="loop scene-caption peg-caption"><rect x="28" y="330" width="176" height="37" rx="2" fill="#f5edde"/><circle cx="46" cy="349" r="4" fill="#b63c2f"/><text x="59" y="354">挂在绳上，伸手就拿</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">10</span><div><h3><span lang="zh">文夹 InkPeg</span><span lang="en">InkPeg</span></h3><p><span lang="zh">把眼前的资料挂在绳上，伸手就拿。</span><span lang="en">Pin working files on a rope, always in reach.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-adg">
+  <a class="project-link" href="https://adg.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="adg">
+      <img src="assets/portfolio/adg.webp" alt="ADG 数据闸门纸质微缩模型：混合材料经过核对，整理为关联来源的资料，异常材料单独留存" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">11 / DATA GATEWAY</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g class="loop adg-intake" fill="#f5edde" stroke="#665e53" stroke-width="1.4">
+  <path d="M-14-22H7l7 7v34h-28Z"/><path d="M7-22v8h7M-7-7H7M-7 0H7M-7 7H3"/>
+</g>
+<rect class="loop adg-scan" x="252" y="126" width="82" height="6" fill="#b63c2f"/>
+<g class="loop adg-accounted" stroke="#b63c2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m270 166 6 6 13-15M296 164h23m-49 20 6 6 13-15M296 182h23m-49 20 6 6 13-15M296 200h23"/>
+</g>
+<g class="loop adg-trace" stroke="#b63c2f" stroke-width="1.8" stroke-linecap="round">
+  <path d="M452 219v-24m19 15v-24m20 14v-24"/>
+  <circle cx="452" cy="219" r="5"/><circle cx="471" cy="210" r="5"/><circle cx="491" cy="200" r="5"/>
+</g>
+<g class="loop adg-warning">
+  <rect x="420" y="294" width="153" height="31" rx="2" fill="#f5edde"/>
+  <path d="m431 317 8-15 8 15Zm8-10v4m0 3v.5" stroke="#b63c2f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="455" y="315" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">未读项显性报告</text>
+</g>
+<g class="loop adg-input-label"><rect x="32" y="341" width="164" height="35" rx="2" fill="#f5edde"/><text x="48" y="365" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">01 材料逐一入账</text></g>
+<g class="loop adg-parse-label"><rect x="216" y="341" width="164" height="35" rx="2" fill="#f5edde"/><text x="232" y="365" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">02 解析与核对</text></g>
+<g class="loop adg-result-label"><rect x="400" y="341" width="172" height="35" rx="2" fill="#f5edde"/><text x="416" y="365" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">03 结果可追溯</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">11</span><div><h3><span lang="zh">ADG · Agent 数据网关</span><span lang="en">ADG · Agent Data Gateway</span></h3><p><span lang="zh">让复杂材料成为 Agent 可读、可追溯的数据。</span><span lang="en">Turn complex files into traceable, agent-ready data.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-desktop-skill">
+  <a class="project-link" href="https://github.com/CSlawyer1985/macos-desktop-web-skill" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="desktop-skill">
+      <img src="assets/portfolio/desktop-skill.webp" alt="macOS 桌面网页 Skill 微缩静物：折页网页立牌经石墨导轨连向待开窗口的微缩桌面屏" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">12 / DESIGN SKILL</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<circle class="loop dsk-travel" r="4" fill="#b63c2f"/>
+<g class="loop dsk-menubar"><rect x="238" y="118" width="159" height="10" rx="2" fill="#f5edde"/><circle cx="245" cy="123" r="2.2" fill="#b63c2f"/><path d="M254 123h16m8 0h14m8 0h12M372 123h16" stroke="#b3a58c" stroke-width="1.6" stroke-linecap="round"/></g>
+<g class="loop dsk-win-a"><rect x="250" y="130" width="104" height="74" rx="3" fill="#f5edde" stroke="#c2ae93"/><path d="M250 143h104" stroke="#e0d4bd"/><circle cx="258" cy="136.5" r="1.7" fill="#c9bda6"/><circle cx="264" cy="136.5" r="1.7" fill="#c9bda6"/><path d="M258 156h52M258 168h64M258 180h44" stroke="#d8ccb6" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="loop dsk-win-b"><rect x="264" y="144" width="104" height="74" rx="3" fill="#f5edde" stroke="#c2ae93"/><path d="M264 157h104" stroke="#e0d4bd"/><circle cx="272" cy="150.5" r="1.7" fill="#c9bda6"/><circle cx="278" cy="150.5" r="1.7" fill="#c9bda6"/><path d="M272 172h58M272 184h48" stroke="#d8ccb6" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="loop dsk-win-c"><rect x="278" y="158" width="104" height="74" rx="3" fill="#f5edde" stroke="#c2ae93"/><path d="M278 171h104" stroke="#e0d4bd"/><circle cx="286" cy="164.5" r="1.7" fill="#c9bda6"/><circle cx="292" cy="164.5" r="1.7" fill="#c9bda6"/><path d="M286 186h60M286 198h46M286 210h52" stroke="#d8ccb6" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="loop dsk-dock"><rect x="262" y="237" width="92" height="20" rx="5" fill="#f5edde" stroke="#c2ae93"/></g>
+<rect class="loop dsk-tile dsk-tile-a" x="270" y="240" width="14" height="14" rx="3" fill="#e4d8c4"/>
+<rect class="loop dsk-tile dsk-tile-b" x="289" y="240" width="14" height="14" rx="3" fill="#e4d8c4"/>
+<rect class="loop dsk-tile dsk-tile-c" x="308" y="240" width="14" height="14" rx="3" fill="#e4d8c4"/>
+<rect class="loop dsk-tile dsk-tile-red" x="327" y="240" width="14" height="14" rx="3" fill="#b63c2f"/>
+<g class="loop dsk-caption"><rect x="28" y="330" width="192" height="37" rx="2" fill="#f5edde"/><circle cx="46" cy="349" r="4" fill="#b63c2f"/><text x="58" y="354">把网站，开成一张桌面</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">12</span><div><h3><span lang="zh">macOS 桌面网页 Skill</span><span lang="en">macOS Desktop Web Skill</span></h3><p><span lang="zh">把网站做成 macOS 风格的可交互桌面。</span><span lang="en">Turn a website into an interactive macOS-style desktop.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<article class="project-item project-tuxiuxiu">
+  <a class="project-link" href="https://img.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="tuxiuxiu">
+      <img src="assets/portfolio/tuxiuxiu.webp" alt="图修修活动照片批量处理微缩静物：归档原片叠、选样比对板与另存成品托盘" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">13 / PHOTO SKILL</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g stroke="#b63c2f" stroke-width="1.8">
+  <g class="loop txx-pick txx-pick-a"><circle cx="273" cy="186" r="5" fill="#b63c2f" stroke="none"/><path d="m270.6 186 1.9 1.9 3.4-3.9" stroke="#fff4de"/></g>
+  <g class="loop txx-pick txx-pick-b"><circle cx="313" cy="182" r="5" fill="#b63c2f" stroke="none"/><path d="m310.6 182 1.9 1.9 3.4-3.9" stroke="#fff4de"/></g>
+  <g class="loop txx-pick txx-pick-c"><circle cx="353" cy="186" r="5" fill="#b63c2f" stroke="none"/><path d="m350.6 186 1.9 1.9 3.4-3.9" stroke="#fff4de"/></g>
+</g>
+<g class="loop txx-sample-a"><rect x="241" y="186" width="32" height="62" rx="2" fill="#f8f2e4" stroke="#cec2aa"/><path d="M247 224h20M247 234h14" stroke="#d8ccb6" stroke-width="2" stroke-linecap="round"/></g>
+<g class="loop txx-sample-b"><rect x="281" y="182" width="32" height="62" rx="2" fill="#f8f2e4" stroke="#cec2aa"/><path d="M287 224h20M287 234h14" stroke="#d8ccb6" stroke-width="2" stroke-linecap="round"/></g>
+<g class="loop txx-sample-c"><rect x="321" y="186" width="32" height="62" rx="2" fill="#f8f2e4" stroke="#cec2aa"/><path d="M327 224h20M327 234h14" stroke="#d8ccb6" stroke-width="2" stroke-linecap="round"/></g>
+<g class="loop txx-stamp"><rect x="288" y="164" width="18" height="14" rx="2" fill="#6a6355"/><rect x="293" y="178" width="8" height="14" fill="#7d7668"/><rect x="284" y="192" width="28" height="9" rx="2" fill="#b63c2f"/></g>
+<g class="loop txx-seal" stroke="#b63c2f" stroke-width="1.6"><rect x="288" y="194" width="18" height="13" rx="1.5"/><path d="M291 198h12M291 202h8"/></g>
+<g class="loop txx-out-a"><rect x="444" y="240" width="44" height="26" rx="2" fill="#f8f2e4" stroke="#cec2aa"/><path d="M450 248h20M450 254h14" stroke="#d8ccb6" stroke-width="2" stroke-linecap="round"/></g>
+<g class="loop txx-out-b"><rect x="448" y="233" width="44" height="26" rx="2" fill="#f8f2e4" stroke="#cec2aa"/><path d="M454 241h20M454 247h14" stroke="#d8ccb6" stroke-width="2" stroke-linecap="round"/></g>
+<g class="loop txx-out-c"><rect x="446" y="226" width="44" height="26" rx="2" fill="#f8f2e4" stroke="#cec2aa"/><path d="M452 234h20M452 240h14" stroke="#d8ccb6" stroke-width="2" stroke-linecap="round"/></g>
+<g class="loop txx-caption"><rect x="28" y="330" width="168" height="37" rx="2" fill="#f5edde"/><circle cx="46" cy="349" r="4" fill="#b63c2f"/><text x="59" y="354">先选样，后批量</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">13</span><div><h3><span lang="zh">图修修 · TuxiuXiu</span><span lang="en">TuxiuXiu</span></h3><p><span lang="zh">先选样，后批量，本机成组修好。</span><span lang="en">Select samples first, then batch-retouch locally.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<!--
+内容类型 A。延续产品区的 modular-grid 与原卡片结构，教学目录指向独立课件。
+动效使用 L3 的原生 SVG 和现有播放管理器，按选课、打开课件、逐帧推演组织。
+参考：法律概念 Wiki、法律 Agent 解构。按原有 3/2/1 列重排。
+-->
+<article class="project-item project-ai-teaching">
+  <a class="project-link" href="https://learn.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="ai-teaching">
+      <img src="assets/portfolio/ai-teaching.webp" alt="" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">14 / EDUCATION</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+        <path class="loop teaching-select" d="m169 181 4 4 10-10" stroke="#f5edde" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle class="loop teaching-travel" r="4.5" fill="#b63c2f" stroke="#f5edde" stroke-width="1.2"/>
+        <g class="loop teaching-board">
+          <g stroke="#ede0c8" stroke-width="1.4">
+            <path class="loop draw teaching-tokens" pathLength="1" d="M315 120h33"/>
+            <path class="loop draw teaching-focus" pathLength="1" d="M373 120h25"/>
+            <path class="loop draw teaching-output" pathLength="1" d="M443 120h29"/>
+          </g>
+          <g class="loop appear teaching-input" text-anchor="middle">
+            <circle cx="299" cy="120" r="7" fill="#f5edde"/>
+            <text class="teaching-label" x="299" y="154" lang="zh">输入</text>
+            <text class="teaching-label" x="299" y="154" lang="en">INPUT</text>
+          </g>
+          <g class="loop appear teaching-tokens" text-anchor="middle">
+            <rect x="353" y="113" width="14" height="14" rx="1" fill="#f5edde"/>
+            <text class="teaching-label" x="360" y="154" lang="zh">分词</text>
+            <text class="teaching-label" x="360" y="154" lang="en">TOKENS</text>
+          </g>
+          <g class="loop appear teaching-focus" text-anchor="middle">
+            <path d="m410 126 12-18 12 18" fill="none" stroke="#f5edde" stroke-width="1.5"/>
+            <circle cx="410" cy="126" r="3" fill="#f5edde"/><circle cx="422" cy="108" r="3" fill="#f5edde"/><circle cx="434" cy="126" r="3" fill="#f5edde"/>
+            <text class="teaching-label" x="422" y="154" lang="zh">注意力</text>
+            <text class="teaching-label" x="422" y="154" lang="en">ATTENTION</text>
+          </g>
+          <g class="loop appear teaching-output" text-anchor="middle">
+            <rect x="479" y="113" width="14" height="14" rx="1" fill="#b63c2f" stroke="#f5edde" stroke-width="1.2"/>
+            <text class="teaching-label" x="486" y="154" lang="zh">生成</text>
+            <text class="teaching-label" x="486" y="154" lang="en">OUTPUT</text>
+          </g>
+          <g class="loop teaching-progress">
+            <text class="teaching-label" x="292" y="211" lang="zh">逐帧推演</text>
+            <text class="teaching-label" x="292" y="211" lang="en">STEP BY STEP</text>
+            <path d="M292 225h195" stroke="#d4c7ae" stroke-width="1" opacity=".5"/>
+            <path class="loop draw teaching-progress-line" pathLength="1" d="M292 225h195" stroke="#e79475" stroke-width="2" stroke-linecap="round"/>
+            <path d="M292 221v8m65-8v8m65-8v8m65-8v8" stroke="#ede0c8" stroke-width="1.5"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">14</span><div><h3><span lang="zh">AI 教学模块</span><span lang="en">Interactive AI Lessons</span></h3><p><span lang="zh">用 20 个交互课件拆解大模型与 Agent 工程。</span><span lang="en">Explore how language models and AI agents work in 20 interactive lessons.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<!--
+回声 FM：内容类型 B 流程/步骤 + H 执行叙事。沿用产品区 modular-grid 与原卡片结构。
+8 秒动效：电波抵达 → 调谐选段 → 单集卡送入核实 → 归入简报板，淡出复位。
+参考：ADG 的数据闸门与 AI 教学模块的步骤叙事；按原有 3/2/1 列重排。
+-->
+<article class="project-item project-fm">
+  <a class="project-link" href="https://fm.chenshi.ai/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="fm">
+      <img src="assets/portfolio/fm.webp" alt="回声 FM 收讯台纸质微缩模型：待听单集卡经调谐台核实，归档到简报板" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">15 / PODCAST BRIEFING</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<g stroke="#b63c2f" stroke-width="2" stroke-linecap="round">
+  <path class="loop draw fm-wave-a" pathLength="1" d="M244 64q10 14 0 28"/>
+  <path class="loop draw fm-wave-b" pathLength="1" d="M254 54q16 24 0 48"/>
+  <path class="loop draw fm-wave-c" pathLength="1" d="M264 44q22 34 0 68"/>
+</g>
+<g stroke="#b63c2f" stroke-width="3" stroke-linecap="round">
+  <path class="loop fm-bar" style="--bar:0" d="M222 216v18"/>
+  <path class="loop fm-bar" style="--bar:1" d="M230 210v30"/>
+  <path class="loop fm-bar" style="--bar:2" d="M238 214v22"/>
+  <path class="loop fm-bar" style="--bar:3" d="M246 208v34"/>
+  <path class="loop fm-bar" style="--bar:4" d="M254 213v24"/>
+  <path class="loop fm-bar" style="--bar:5" d="M262 210v30"/>
+  <path class="loop fm-bar" style="--bar:6" d="M270 216v18"/>
+</g>
+<g class="loop fm-needle"><rect x="305.5" y="173" width="2.6" height="55" rx="1.3" fill="#b63c2f"/><circle cx="306.8" cy="173" r="3.4" fill="#b63c2f"/></g>
+<g class="loop fm-card">
+  <rect x="95" y="245" width="66" height="52" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect x="101" y="251" width="54" height="6" rx="1" fill="#b63c2f"/>
+  <path d="M103 267h38M103 276h46M103 285h28" stroke="#b9ab92" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g class="loop fm-lines" stroke="#b63c2f" stroke-width="2" stroke-linecap="round"><path d="M508 250h22M508 262h18M508 274h14"/></g>
+<g class="loop fm-verified"><rect x="430" y="304" width="96" height="27" rx="2" fill="#f5edde"/><path d="m440 317 4 4 8-9" stroke="#b63c2f" stroke-width="2"/><text x="459" y="323">逐段核实</text></g>
+<g class="loop fm-seal"><circle cx="520" cy="286" r="9" fill="#b63c2f"/><path d="m516 286 3 3 6-7" stroke="#fff4de" stroke-width="2"/></g>
+<g class="loop fm-caption"><rect x="28" y="330" width="196" height="37" rx="2" fill="#f5edde"/><circle cx="46" cy="349" r="4" fill="#b63c2f"/><text x="59" y="354">听见判断形成的那一段</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">15</span><div><h3><span lang="zh">回声 FM</span><span lang="en">Echo FM</span></h3><p><span lang="zh">每周盘点全球 AI 播客，逐段核实后写成简报。</span><span lang="en">Weekly briefings from global AI podcasts, checked quote by quote.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article>
+<!--
+AI 产品矩阵：内容类型 E 关系网络 + D 数据对比。沿用产品区网格与原卡片结构。
+8 秒动效：坐标轴绘出 → 产品卡逐格落位 → 选中项转朱红 → 衍生连线亮起 → 详情卡滑出，淡出复位。
+参考：Skill Hub 的模块托盘与 ADG 的来源连线；按原有 3/2/1 列重排。
+-->
+<article class="project-item project-apm">
+  <a class="project-link" href="https://legalagi.cn/tools/ai-product-matrix/" target="_blank" rel="noopener noreferrer">
+    <div class="project-art" data-art="apm">
+      <img src="assets/portfolio/ai-product-matrix.webp" alt="AI 产品矩阵纸质微缩模型：产品卡落入坐标板，选中项以朱红连线标出上下游关系" width="1200" height="800" loading="lazy">
+      <span class="art-corner art-corner-tl" aria-hidden="true"></span><span class="art-corner art-corner-br" aria-hidden="true"></span>
+      <span class="art-index">16 / PRODUCT ATLAS</span>
+      <span class="art-action"><span lang="zh">访问项目</span><span lang="en">Visit project</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
+      <svg class="art-motion" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+<path class="loop draw apm-axis" pathLength="1" d="M210 266V148M210 266h178" stroke="#8a7f6c" stroke-width="2" stroke-linecap="round"/>
+<g>
+  <rect class="loop apm-tile" style="--i:0" x="225" y="160" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:1" x="267" y="160" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:2" x="309" y="160" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:3" x="351" y="160" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:4" x="225" y="192" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:5" x="267" y="192" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:6" x="309" y="192" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:7" x="351" y="192" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:8" x="225" y="224" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:9" x="267" y="224" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:10" x="309" y="224" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect class="loop apm-tile" style="--i:11" x="351" y="224" width="32" height="20" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+</g>
+<g class="loop apm-pick">
+  <rect x="309" y="192" width="32" height="20" rx="2" fill="#b63c2f"/>
+  <path d="M314 197h22M314 202h16M314 207h20" stroke="#fff4de" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<rect class="loop apm-ring" x="305" y="188" width="40" height="28" rx="4" stroke="#b63c2f" stroke-width="2.5"/>
+<g stroke="#b63c2f" stroke-width="2" stroke-linecap="round">
+  <path class="loop draw apm-link" pathLength="1" d="M325 202C298 184 270 170 241 170"/>
+  <path class="loop draw apm-link" pathLength="1" d="M325 202C352 184 356 170 367 170"/>
+  <path class="loop draw apm-link" pathLength="1" d="M325 202C316 220 300 231 283 234"/>
+</g>
+<g class="loop apm-detail">
+  <rect x="440" y="222" width="90" height="62" rx="2" fill="#f8f2e4" stroke="#c2ae93"/>
+  <rect x="440" y="222" width="90" height="12" rx="2" fill="#b63c2f"/>
+  <path d="M448 228h18M470 228h10" stroke="#fff4de" stroke-width="2" stroke-linecap="round"/>
+  <path d="M450 244h70M450 253h54M450 262h64" stroke="#b9ab92" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="454" cy="274" r="3" fill="#b63c2f"/>
+  <rect x="463" y="270" width="22" height="7" rx="1" fill="#e3d4bd"/>
+  <rect x="490" y="270" width="24" height="7" rx="1" fill="#e3d4bd"/>
+</g>
+<g class="loop apm-caption"><rect x="28" y="330" width="220" height="37" rx="2" fill="#f5edde"/><circle cx="46" cy="349" r="4" fill="#b63c2f"/><text x="59" y="354">把 85 个产品放回坐标</text></g>
+      </svg>
+    </div>
+    <div class="project-caption"><span class="project-no">16</span><div><h3><span lang="zh">AI 产品矩阵</span><span lang="en">AI Product Atlas</span></h3><p><span lang="zh">把 85 个中美 AI 产品放回坐标，看清自主程度与衍生关系。</span><span lang="en">85 Chinese and US AI products mapped by autonomy and lineage.</span></p></div><span class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></div>
+  </a></article></div>
+  <div class="gallery-foot"><span>MADE WITH CURIOSITY. BUILT IN PUBLIC.</span><a href="https://github.com/CSlawyer1985" target="_blank" rel="noopener noreferrer"><span lang="zh">更多开源探索</span><span lang="en">More on GitHub</span> ↗</a></div>
+</section>
+    <!-- ═══ CONTACT ═══ -->
+    <section class="contact" id="contact">
+      <div class="contact__center">
+        <div class="contact__kicker-wrap" data-reveal>
+          <span class="ln"></span>
+          <span lang="zh">取得联系</span><span lang="en">GET IN TOUCH</span>
+          <span class="ln"></span>
+        </div>
+        <h2 class="contact__title" data-reveal>
+          <a href="about.html" lang="zh">聊聊</a><a href="about.html" lang="en">Let's talk</a>
+          <svg class="contact__underline" viewBox="0 0 360 18" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M12 13 Q 180 3, 348 11" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </h2>
+        <p class="contact__sub" data-reveal>
+          <span lang="zh">聊聊法律、AI、法律科技，或者一起搞点事情。</span>
+          <span lang="en">Let's talk construction law, AI, legal tech — or build something together.</span>
+        </p>
+        <p class="contact__status" data-reveal>
+          <span class="pulse"></span>
+          <span lang="zh">当前开放合作 · Available</span>
+          <span lang="en">Open for collaboration · Available</span>
+        </p>
+      </div>
+
+      <div class="contact__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span class="marquee__set">ALB China 区域市场十五佳 · 商法 A-List 法律精英 · LegalOne 实务先锋 45 强 · 律新社管理合伙人 20 佳 · 律新社并购品牌之星 · 宁波律协文书大赛一等奖 · 建工 · 房地产 · 投融资 · 收购兼并 · Harness Engineering · Agentic Workflow · 工作区 ＞ 聊天窗口 · 规则放错层比没写规则更糟糕 · 确定性工作用脚本不确定用大模型 · 不写代码也能工程化 · 法律AI的竞争焦点不在Skill在Harness · 从写合同到编排Agent律师角色的根本性位移 · 领域知识就是护城河 · AI不是互联网Token经济学 · 你的知识库需要一个地图 · 知识库不只是往里加最难的是退出 · 数据多不等于好用 · 机器能做的别让大模型来 · 开源精神法律人最缺的一种工作方式 · 法律人的张口就要结论正在阻碍你用好AI · AI时代最被低估的能力叫好玩 四明山法师 AI 夜校 · ALB China 区域市场十五佳 · 商法 A-List 法律精英 · LegalOne 实务先锋 45 强 · 律新社管理合伙人 20 佳 · 律新社并购品牌之星 · 宁波律协文书大赛一等奖 · 建工 · 房地产 · 投融资 · 收购兼并 · Harness Engineering · Agentic Workflow · 工作区 ＞ 聊天窗口 · 规则放错层比没写规则更糟糕 · 确定性工作用脚本不确定用大模型 · 不写代码也能工程化 · 法律AI的竞争焦点不在Skill在Harness · 从写合同到编排Agent律师角色的根本性位移 · 领域知识就是护城河 · AI不是互联网Token经济学 · 你的知识库需要一个地图 · 知识库不只是往里加最难的是退出 · 数据多不等于好用 · 机器能做的别让大模型来 · 开源精神法律人最缺的一种工作方式 · 法律人的张口就要结论正在阻碍你用好AI · AI时代最被低估的能力叫好玩 四明山法师 AI 夜校 · </span>
+          <span class="marquee__set">ALB China 区域市场十五佳 · 商法 A-List 法律精英 · LegalOne 实务先锋 45 强 · 律新社管理合伙人 20 佳 · 律新社并购品牌之星 · 宁波律协文书大赛一等奖 · 建工 · 房地产 · 投融资 · 收购兼并 · Harness Engineering · Agentic Workflow · 工作区 ＞ 聊天窗口 · 规则放错层比没写规则更糟糕 · 确定性工作用脚本不确定用大模型 · 不写代码也能工程化 · 法律AI的竞争焦点不在Skill在Harness · 从写合同到编排Agent律师角色的根本性位移 · 领域知识就是护城河 · AI不是互联网Token经济学 · 你的知识库需要一个地图 · 知识库不只是往里加最难的是退出 · 数据多不等于好用 · 机器能做的别让大模型来 · 开源精神法律人最缺的一种工作方式 · 法律人的张口就要结论正在阻碍你用好AI · AI时代最被低估的能力叫好玩 四明山法师 AI 夜校 · </span>
+        </div>
+      </div>
+
+      <div class="contact__bar">
+        <a class="cbar__item cbar__item--mail" href="mailto:worldmodel@agent.qq.com">
+          <span class="cbar__lbl">EMAIL</span>
+          <span class="cbar__val cbar__val--mail">worldmodel@agent.qq.com</span>
+          <span class="cbar__arr">→</span>
+        </a>
+        <a class="cbar__item" href="https://github.com/CSlawyer1985" target="_blank" rel="noopener">
+          <span class="cbar__logo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.92.58.1.79-.25.79-.56v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18.92-.26 1.9-.38 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </span>
+          <span class="cbar__val">CSlawyer1985 <em>· GitHub</em></span>
+          <span class="cbar__arr">→</span>
+        </a>
+        <a class="cbar__item" href="https://space.bilibili.com/354063681" target="_blank" rel="noopener">
+          <span class="cbar__logo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </span>
+          <span class="cbar__val">法律AGI之路 <em>· Bilibili</em></span>
+          <span class="cbar__arr">→</span>
+        </a>
+        <div class="cbar__item cbar__item--wechat">
+          <span class="cbar__lbl"><span lang="zh">微信 / WeChat</span><span lang="en">WeChat</span></span>
+          <div class="qr" aria-label="微信二维码">
+            <img src="assets/qr-wechat.png" alt="微信二维码" style="width:100%;height:100%;object-fit:contain;position:absolute;inset:0;">
+          </div>
+          <span class="cbar__soon"><span lang="zh">我的微信</span><span lang="en">My WeChat</span></span>
+        </div>
+      </div>
+
+      <div class="contact__foot">
+        <span><a href="about.html">© 2026 陈石</a>&nbsp;&nbsp;<span id="busuanzi_container_site_pv"><span id="busuanzi_value_site_pv">…</span></span></span>
+        <a href="#hero" class="to-top">
+          <span lang="zh">回到顶部</span><span lang="en">Back to top</span> <span class="arr">↑</span>
+        </a>
+      </div>
+    </section>
+  </main>
